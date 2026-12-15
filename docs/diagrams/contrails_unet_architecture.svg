@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 472" width="1140" height="472">
+  <defs>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.0" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16A34A"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1138" height="470" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="32.0" y="34.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A">Contrails Semantic Segmentation Pipeline (U-Net &amp; FLAIR-1 Transfer)</text>
+  <text x="32.0" y="56.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#64748B">GOES-16 Ash Composite · ResNeSt-26d / EfficientNet-B1 · Multi-Scale Skip Decoder · 4-Fold CV &amp; RLE</text>
+  <text x="120.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">1. GOES-16 Input</text>
+  <text x="350.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">2. Multi-Scale Encoder</text>
+  <text x="672.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4338CA">3. U-Net Decoder</text>
+  <text x="965.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">4. Mask, CV &amp; RLE</text>
+  <rect x="28.0" y="114.0" width="184.0" height="152.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="40.0" y="130.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">Satellite Input</text>
+  <rect x="160.8" y="120.0" width="41.2" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="181.4" y="130.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">256²</text>
+  <rect x="28.0" y="278.0" width="184.0" height="120.0" rx="12" fill="#FAF5FF" stroke="#C4B5FD" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="40.0" y="294.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#6D28D9">Transfer Init</text>
+  <rect x="140.4" y="284.0" width="61.6" height="20" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="171.2" y="294.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#6D28D9">FLAIR-1</text>
+  <rect x="246.0" y="114.0" width="208.0" height="284.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="258.0" y="130.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">smp Encoder</text>
+  <rect x="375.6" y="120.0" width="68.4" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="409.8" y="130.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">4 Stages</text>
+  <rect x="568.0" y="114.0" width="208.0" height="284.0" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="580.0" y="130.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#475569">smp Decoder</text>
+  <rect x="718.0" y="120.0" width="48.0" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="742.0" y="130.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#475569">U-Net</text>
+  <rect x="822.0" y="114.0" width="286.0" height="130.0" rx="12" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="834.0" y="130.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#C2410C">Output &amp; Objective</text>
+  <rect x="1029.6" y="120.0" width="68.4" height="20" rx="10" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="1063.8" y="130.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#C2410C">DiceLoss</text>
+  <rect x="822.0" y="262.0" width="286.0" height="136.0" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+  <text x="834.0" y="278.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#15803D">4-Fold CV &amp; Submission</text>
+  <rect x="1050.0" y="268.0" width="48.0" height="20" rx="10" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.2"/>
+  <text x="1074.0" y="278.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.0" font-weight="700" fill="#15803D">k = 4</text>
+  <rect x="40.0" y="148.0" width="160.0" height="48.0" rx="8" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="120.0" y="165.3" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0F172A">GOES-16 Ash RGB</text>
+  <text x="120.0" y="182.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="500" fill="#64748B">3-Ch Composite · Norm</text>
+  <rect x="40.0" y="210.0" width="160.0" height="44.0" rx="8" fill="#EEF2F6" stroke="#475569" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="120.0" y="225.8" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">D4 Augmentations</text>
+  <text x="120.0" y="241.7" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="500" fill="#64748B">HFlip · VFlip · Rot90</text>
+  <rect x="40.0" y="308.0" width="160.0" height="46.0" rx="8" fill="#F1E8FF" stroke="#7C3AED" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="120.0" y="324.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#2E1065">FLAIR-1 Pretrain</text>
+  <text x="120.0" y="341.1" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.3" font-weight="500" fill="#64748B">13-Class Aerial Imagery</text>
+  <text x="120.0" y="376.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="500" fill="#6D28D9">Transfer ckpt (strict=False)</text>
+  <rect x="262.0" y="152.0" width="176.0" height="38.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="350.0" y="171.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Stage 1 · 128×128</text>
+  <rect x="262.0" y="204.0" width="176.0" height="38.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="350.0" y="223.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Stage 2 · 64×64</text>
+  <rect x="262.0" y="256.0" width="176.0" height="38.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="350.0" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Stage 3 · 32×32</text>
+  <rect x="262.0" y="308.0" width="176.0" height="46.0" rx="8" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="350.0" y="324.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.4" font-weight="600" fill="#0F172A">Bottleneck · 16×16</text>
+  <text x="350.0" y="341.1" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.100000000000001" font-weight="500" fill="#64748B">ResNeSt-26d / EffNet-B1</text>
+  <text x="350.0" y="376.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.4" font-weight="500" fill="#64748B">timm-resnest26d · efficientnet-b1</text>
+  <rect x="584.0" y="152.0" width="176.0" height="38.0" rx="8" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="672.0" y="171.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Decoder 1 · 256×256</text>
+  <rect x="584.0" y="204.0" width="176.0" height="38.0" rx="8" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="672.0" y="223.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Decoder 2 · 64→128</text>
+  <rect x="584.0" y="256.0" width="176.0" height="38.0" rx="8" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="672.0" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="600" fill="#0F172A">Decoder 3 · 32→64</text>
+  <rect x="584.0" y="308.0" width="176.0" height="46.0" rx="8" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="672.0" y="324.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.4" font-weight="600" fill="#0F172A">Decoder 4 · 16→32</text>
+  <text x="672.0" y="341.1" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.100000000000001" font-weight="500" fill="#64748B">Upsample + Conv</text>
+  <text x="672.0" y="376.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="500" fill="#64748B">U-Net primary · FPN variant</text>
+  <rect x="836.0" y="148.0" width="258.0" height="46.0" rx="8" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="965.0" y="164.6" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.0" font-weight="600" fill="#0F172A">Contrail Prob Mask</text>
+  <text x="965.0" y="181.1" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.7" font-weight="500" fill="#64748B">1×1 Conv → Sigmoid · 256×256</text>
+  <rect x="836.0" y="205.0" width="258.0" height="27.0" rx="6" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="965.0" y="218.5" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.3" font-weight="600" fill="#431407">Smooth DiceLoss · AdamW · CosineLR</text>
+  <rect x="836.0" y="294.0" width="258.0" height="38.0" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="965.0" y="307.7" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#14532D">4-Fold CV Ensemble</text>
+  <text x="965.0" y="321.4" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="500" fill="#64748B">PyTorch Lightning · Val IoU</text>
+  <rect x="836.0" y="348.0" width="258.0" height="38.0" rx="8" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="965.0" y="361.7" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Fortran-Order RLE</text>
+  <text x="965.0" y="375.4" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="500" fill="#64748B">utils.py · Global Dice Metric</text>
+  <line x1="120.0" y1="196.0" x2="120.0" y2="207.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M 200.0 232.0 L 221.0 232.0 Q 228.0 232.0 228.0 225.0 L 228.0 178.0 Q 228.0 171.0 235.0 171.0 L 259.0 171.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <line x1="200.0" y1="331.0" x2="259.0" y2="331.0" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#arrowPurple)"/>
+  <line x1="350.0" y1="190.0" x2="350.0" y2="201.0" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+  <line x1="350.0" y1="242.0" x2="350.0" y2="253.0" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+  <line x1="350.0" y1="294.0" x2="350.0" y2="305.0" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowTeal)"/>
+  <rect x="465.0" y="124.5" width="92.0" height="19" rx="9.5" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.1"/>
+  <text x="511.0" y="134.0" text-anchor="middle" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="600" fill="#0F766E">Skip Features</text>
+  <line x1="438.0" y1="171.0" x2="581.0" y2="171.0" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#arrowTeal)"/>
+  <line x1="438.0" y1="223.0" x2="581.0" y2="223.0" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#arrowTeal)"/>
+  <line x1="438.0" y1="275.0" x2="581.0" y2="275.0" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#arrowTeal)"/>
+  <line x1="438.0" y1="331.0" x2="581.0" y2="331.0" stroke="#4F46E5" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+  <line x1="672.0" y1="308.0" x2="672.0" y2="297.0" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+  <line x1="672.0" y1="256.0" x2="672.0" y2="245.0" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+  <line x1="672.0" y1="204.0" x2="672.0" y2="193.0" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowIndigo)"/>
+  <line x1="760.0" y1="171.0" x2="833.0" y2="171.0" stroke="#3B82F6" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+  <line x1="965.0" y1="244.0" x2="965.0" y2="259.0" stroke="#16A34A" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+  <line x1="965.0" y1="332.0" x2="965.0" y2="345.0" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+  <rect x="32.0" y="430.0" width="12" height="12" rx="3" fill="#E8F1FD" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="50.0" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Inputs &amp; RLE Output</text>
+  <rect x="203.4" y="430.0" width="12" height="12" rx="3" fill="#F1E8FF" stroke="#7C3AED" stroke-width="1.3"/>
+  <text x="221.4" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">FLAIR-1 Transfer Init</text>
+  <rect x="388.0" y="430.0" width="12" height="12" rx="3" fill="#D9F5EE" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="406.0" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Multi-Scale Encoder</text>
+  <rect x="559.4" y="430.0" width="12" height="12" rx="3" fill="#E8EAFC" stroke="#4F46E5" stroke-width="1.3"/>
+  <text x="577.4" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">U-Net / FPN Decoder</text>
+  <rect x="730.8" y="430.0" width="12" height="12" rx="3" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.3"/>
+  <text x="748.8" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">Smooth DiceLoss</text>
+  <rect x="875.8" y="430.0" width="12" height="12" rx="3" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="893.8" y="436.0" text-anchor="start" dominant-baseline="central" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">4-Fold CV Ensemble</text>
+</svg>
